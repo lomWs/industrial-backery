@@ -27,12 +27,7 @@ on IEC 61131-3 programming languages and finite state machines.
 ---
 ### Production Line Overview
 
-<!-- Upload an image to media/production-line.png
-and uncomment the following line:
 
-![Production Line](media/production-line.png)
-
--->
 <img width="1343" height="298" alt="image" src="https://github.com/user-attachments/assets/c4d86225-572a-406c-b001-fb2dad72e001" />
 
 ---
