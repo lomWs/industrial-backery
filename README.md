@@ -25,16 +25,6 @@ maintainable and scalable industrial control architecture based
 on IEC 61131-3 programming languages and finite state machines.
 
 ---
-
-## 🎬 Project Demonstration
-
-### Complete Production Line
-
-<!-- INSERT FULL PRODUCTION LINE VIDEO HERE -->
-
-> A demonstration of the complete automated production process,
-> from raw material preparation to final warehouse storage.
-
 ### Production Line Overview
 
 <!-- Upload an image to media/production-line.png
@@ -43,6 +33,7 @@ and uncomment the following line:
 ![Production Line](media/production-line.png)
 
 -->
+<img width="1343" height="298" alt="image" src="https://github.com/user-attachments/assets/c4d86225-572a-406c-b001-fb2dad72e001" />
 
 ---
 
@@ -95,6 +86,8 @@ Responsible for raw material preparation and recipe management.
 - Timeout and fault handling.
 
 <!-- INSERT STATION 1 VIDEO HERE -->
+<img width="1900" height="1034" alt="image" src="https://github.com/user-attachments/assets/b518bcf7-c338-4916-bf8d-7951620427de" />
+
 
 ### Station 2 — Sorting and Fermentation
 
@@ -111,6 +104,10 @@ Responsible for product classification and intermediate accumulation.
 - Upstream production interlocking.
 
 <!-- INSERT STATION 2 VIDEO HERE -->
+<img width="1861" height="1036" alt="image" src="https://github.com/user-attachments/assets/9ea19442-ad25-4e53-b461-bcb14f73c781" />
+<img width="1872" height="1040" alt="image" src="https://github.com/user-attachments/assets/43c52e13-decf-4252-8a46-e21b5344ee2e" />
+
+
 
 ### Station 3 — Baking and Packaging
 
@@ -126,6 +123,8 @@ Responsible for baking and automated product packaging.
 - Synchronization with downstream transportation.
 
 <!-- INSERT STATION 3 VIDEO HERE -->
+<img width="1872" height="1040" alt="image" src="https://github.com/user-attachments/assets/d890cb3a-4b80-4208-864f-574a8ae39358" />
+
 
 ### Station 4 — Transportation and Warehouse
 
@@ -142,6 +141,8 @@ Responsible for final product transportation and automated storage.
 - Warehouse-full condition management.
 
 <!-- INSERT STATION 4 VIDEO HERE -->
+<img width="1952" height="1047" alt="image" src="https://github.com/user-attachments/assets/7c793e72-297a-4d01-85ed-75d69c6640e2" />
+
 
 ---
 
